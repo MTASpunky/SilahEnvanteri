@@ -12,6 +12,7 @@ Silah Envanteri
 Sil Tuşuna Basarsan Da Siler Chate Yazar Polis Grubuda Değilsen Sadece El Koydu Diye Çıkar Not Silahı Siler Daha Geri Gelmez Baskası Vermese Veya Yetkili Vermese
 <img width="1280" height="720" alt="7" src="https://github.com/user-attachments/assets/ec0479e9-d2af-4bf9-8861-61503ec04873" />
 "[Silah Envanteri] içinde 2 script bulunmaktadır: PolisSilahEnvanterSistemi ve SilahEnvanter. Silahlara el koymak için Polis grubunu eklemeyi unutmayın ACL ye . Eklersen Açılır Sadece (ACL)." 
+-------------------------------
 Özellikler
 Kişisel Silah Envanteri (' tuşu): Oyuncu ' tuşuna basarak taşıdığı silahları ve toplam mermi sayılarını DX arayüzde görebilir, Kapat butonuyla paneli kapatabilir.
 
