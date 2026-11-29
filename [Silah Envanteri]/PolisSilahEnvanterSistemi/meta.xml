@@ -1,0 +1,5 @@
+<meta>
+    <info author="MTASpunky52" version="1.3" type="script" description="Polis Silah Envanter Sistemi"/>
+    <script src="silah_server.lua" type="server"/>
+    <script src="silah_client.lua" type="client"/>
+</meta>
